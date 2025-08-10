@@ -1,0 +1,11 @@
+__pycache__/
+.streamlit/
+*.pyc
+*.log
+*.tmp
+*.pdf
+*.png
+venv/
+.env
+.DS_Store
+.cache/
